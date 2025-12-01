@@ -1,4 +1,4 @@
-🚛 Blackbox Logging SDK
+🚛 KBS (Blackbox Logging SDK)
 ---
 * 📋 기획서
 * ❓ How To Install SDK
