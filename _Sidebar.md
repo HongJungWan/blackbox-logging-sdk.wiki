@@ -7,7 +7,7 @@
 
 🏃‍➡️🏃 Rules
 ---
-* 📑 Convention
+* 📑 Developer Guide & Convention
 
 <br>
 
