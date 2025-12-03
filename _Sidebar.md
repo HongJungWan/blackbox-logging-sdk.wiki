@@ -1,6 +1,6 @@
 🚛 KBS (Blackbox Logging SDK)
 ---
-* 📋 기획서
+* [📋 기획서 보러가기](https://github.com/HongJungWan/blackbox-logging-sdk/wiki/%F0%9F%93%8B-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 * ❓ How To Install SDK
 
 <br>
