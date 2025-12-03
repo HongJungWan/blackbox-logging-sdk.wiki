@@ -7,7 +7,7 @@
 
 🏃‍➡️🏃 Rules
 ---
-* 📑 Developer Guide & Convention
+* [📑 Developer Guide & Convention](https://github.com/HongJungWan/blackbox-logging-sdk/wiki/%F0%9F%93%91-Developer-Guide-&-Convention)
 
 <br>
 
