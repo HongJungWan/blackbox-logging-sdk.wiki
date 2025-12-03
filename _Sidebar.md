@@ -14,7 +14,6 @@
 ⚙️ Configuration
 ---
 * 📗 기능 명세서
-* 🔗 API EndPoint
 * 🛜 Infra Structure
 
 <br>
