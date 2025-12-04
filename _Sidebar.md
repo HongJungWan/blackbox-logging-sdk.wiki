@@ -14,7 +14,7 @@
 ⚙️ Configuration
 ---
 * 📗 기능 명세서
-* 🛜 Infra Structure
+* 🏄‍♂️ Infra Structure
 
 <br>
 
