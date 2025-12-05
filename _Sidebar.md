@@ -13,7 +13,7 @@
 
 ⚙️ Configuration
 ---
-* 📗 기능 명세서
+* [📗 사용자 기능 명세서](https://github.com/HongJungWan/blackbox-logging-sdk/wiki/%F0%9F%93%97-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 * 🏄‍♂️ Infra Structure
 
 <br>
